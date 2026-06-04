@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Home Planners & Engineers | Chennai's Premier Planning Experts</title>
+<meta name="description" content="Chennai's leading architectural and engineering firm offering construction planning, CMDA/DTCP/GCC/Panchayat approvals, and engineering consultancy since 2017.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<!-- DM Sans — same clean sans-serif as PropLeaf reference site -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-26G62L20WD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-26G62L20WD');
+</script>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- Replace your existing #preloader div with this -->
+<div id="preloader">
+  <div class="pl-inner">
+
+    <!-- Animated logo mark -->
+    <div class="pl-logo">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- House shape -->
+        <path class="pl-house" d="M40 10 L70 35 L70 70 L10 70 L10 35 Z" stroke="#b8963e" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+        <!-- Roof peak line -->
+        <path class="pl-roof" d="M40 10 L70 35" stroke="#d4af6a" stroke-width="2.5" stroke-linecap="round"/>
+        <path class="pl-roof" d="M40 10 L10 35" stroke="#d4af6a" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- Door -->
+        <rect class="pl-door" x="32" y="48" width="16" height="22" rx="2" stroke="#b8963e" stroke-width="2" fill="none"/>
+        <!-- Windows -->
+        <rect class="pl-win" x="16" y="44" width="10" height="10" rx="1.5" stroke="#b8963e" stroke-width="1.8" fill="none"/>
+        <rect class="pl-win" x="54" y="44" width="10" height="10" rx="1.5" stroke="#b8963e" stroke-width="1.8" fill="none"/>
+        <!-- Approval checkmark circle -->
+        <circle class="pl-check-circle" cx="60" cy="20" r="10" fill="#b8963e"/>
+        <path class="pl-check" d="M55 20 L58.5 23.5 L65 17" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- Brand name -->
+    <div class="pl-brand">
+      <span class="pl-brand-main">Smart Home</span>
+      <span class="pl-brand-sub">Planners &amp; Engineers</span>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="pl-bar-wrap">
+      <div class="pl-bar"></div>
+    </div>
+
+    <!-- Loading text -->
+    <div class="pl-status" id="plStatus">Preparing your experience...</div>
+
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <img src="assets/img/logo.png" alt="Smart Home Planners logo" class="nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="nav-logo-monogram" style="display:none">SHPE</div>
+    <div class="nav-logo-text">
+      <strong>Smart Home</strong>
+      <span>Planners &amp; Engineers</span>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="workflow.html">Workflow</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <button class="btn-dark-toggle" id="darkToggle" title="Toggle dark mode">🌙</button>
+    <a href="contact.html" class="btn-nav-cta">Free Consultation</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <a href="index.html" class="mobile-link">Home</a>
+  <a href="about.html" class="mobile-link">About</a>
+  <a href="services.html" class="mobile-link">Services</a>
+  <a href="projects.html" class="mobile-link">Projects</a>
+  <a href="workflow.html" class="mobile-link">Workflow</a>
+  <a href="gallery.html" class="mobile-link">Gallery</a>
+  <a href="contact.html" class="mobile-link">Contact</a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<nav id="mobile-bottom-nav">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bn-item active"><i class="bi bi-house-door"></i></a>
+    <a href="about.html" class="bn-item"><i class="bi bi-info-circle"></i></a>
+    <a href="services.html" class="bn-item"><i class="bi bi-gear"></i></a>
+    <a href="projects.html" class="bn-item"><i class="bi bi-briefcase"></i></a>
+    <a href="workflow.html" class="bn-item"><i class="bi bi-diagram-3"></i></a>
+    <a href="gallery.html" class="bn-item"><i class="bi bi-image"></i></a>
+    <a href="contact.html" class="bn-item"><i class="bi bi-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-slider">
+    <div class="hero-slide active">
+      <img src="assets/img/gallery/Mrs.Usha  Rani.jpg.jpeg" alt="Luxury Home" loading="eager">
+    </div>
+    <div class="hero-slide">
+      <img src="assets/img/gallery/1-20.jpg" alt="Engineer at construction site" loading="lazy">
+    </div>
+    <div class="hero-slide">
+      <img src="assets/img/gallery/muruga1.jpg" alt="Building approval" loading="lazy">
+    </div>
+    <div class="hero-slide">
+      <img src="assets/img/gallery/Front View2_8 - Photo.jpg.jpeg" alt="Architect blueprints" loading="lazy">
+    </div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">⭐ Chennai's #1 Rated Planning Firm</div>
+    <!-- HEADLINE: single line, NO italic/cursive, gold accent inline -->
+    <h2 class="hero-headline">Chennai's <span class="gold-word">Premier</span> <br> Planning Experts</h2>
+    <!-- <p class="hero-subline">From Blueprint to Building Approval — handled with precision, speed, and complete transparency.</p> -->
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-gold">🏛️ Get Free Consultation</a>
+      <a href="#services" class="btn btn-outline-white">Explore Services ↓</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge-pill">✅ CMDA Approved</div>
+      <div class="hero-badge-pill">✅ DTCP Certified</div>
+      <div class="hero-badge-pill">✅ GCC Registered</div>
+      <div class="hero-badge-pill">✅ 7 Years Trusted</div>
+    </div>
+  </div>
+  <div class="hero-dots" id="heroDots">
+    <div class="hero-dot active" data-slide="0"></div>
+    <div class="hero-dot" data-slide="1"></div>
+    <div class="hero-dot" data-slide="2"></div>
+    <div class="hero-dot" data-slide="3"></div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stats-inner">
+      <div class="hero-stat">
+        <span class="hero-stat-num counter" data-target="2700">0</span>
+        <span class="hero-stat-label">Happy Customers</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num counter" data-target="7">0</span>
+        <span class="hero-stat-label">Years Experience</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num counter" data-target="13500">0</span>
+        <span class="hero-stat-label">Designs Delivered</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num counter" data-target="98">0</span>
+        <span class="hero-stat-label">% Approval Rate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US — LIGHT THEME -->
+<section id="why">
+  <div class="container">
+    <div class="reveal-left">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">
+        The SHPE Difference
+        <span class="underline-anim"></span>
+      </h2>
+      <p class="section-subtitle">We're not just another consultancy. Here's what sets us apart from the rest.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal" style="transition-delay:0s">
+        <div class="why-icon">⚡</div>
+        <div class="why-title">Fastest Approvals in Chennai</div>
+        <div class="why-desc">Our deep relationships with CMDA, DTCP, GCC, and Panchayat offices mean your applications get processed faster. Average approval time: 30–60 days.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:0.1s">
+        <div class="why-icon">🔒</div>
+        <div class="why-title">100% Legal Compliance</div>
+        <div class="why-desc">Every drawing, plan, and document we prepare strictly adheres to Tamil Nadu building regulations, NBC norms, and local body bye-laws — zero risk to you.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:0.2s">
+        <div class="why-icon">👥</div>
+        <div class="why-title">Dedicated Expert Team</div>
+        <div class="why-desc">You get a personal project manager, licensed architect, structural engineer, and approval specialist — all working together under one roof.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:0.3s">
+        <div class="why-icon">📱</div>
+        <div class="why-title">Real-Time Status Updates</div>
+        <div class="why-desc">Track your approval status anytime. Our team proactively keeps you informed at every stage via WhatsApp, call, and email.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:0.4s">
+        <div class="why-icon">💰</div>
+        <div class="why-title">Transparent Pricing</div>
+        <div class="why-desc">No hidden charges. No surprises. We provide a complete detailed quotation before starting any work, so you know exactly what you're paying for.</div>
+      </div>
+      <div class="why-card reveal" style="transition-delay:0.5s">
+        <div class="why-icon">🏆</div>
+        <div class="why-title">98% Approval Success Rate</div>
+        <div class="why-desc">Our track record speaks for itself. We've secured approvals for 2,700+ projects across 30+ districts in Tamil Nadu with a near-perfect success rate.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-scale">
+        <img src="assets/img/abt.jpg" alt="Engineer at work" class="about-img" loading="lazy">
+        <div class="about-badge">
+          <strong>2017</strong>
+          <span>Established</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="reveal-left">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title" id="aboutTitle">
+            Trusted by 2,700+ Families<br>Across Tamil Nadu
+            <span class="underline-anim"></span>
+          </h2>
+        </div>
+        <p class="reveal" style="transition-delay:0.1s">Smart Home Planners &amp; Engineers is Chennai's most trusted architectural and engineering consultancy. Since 2017, we have helped thousands of families and businesses navigate the complex world of government approvals — from CMDA and DTCP to GCC and Panchayat — with speed, accuracy, and complete transparency.</p>
+        <p class="reveal" style="transition-delay:0.2s">Our team of licensed architects, civil engineers, and approval specialists work together to deliver your dream project from concept to completion — on time, within budget, and fully compliant. We don't just file paperwork; we become your project partner from day one.</p>
+        <div class="about-stats">
+          <div class="about-stat-card reveal" style="transition-delay:0.1s">
+            <span class="about-stat-num counter" data-target="2700">0</span>
+            <span class="about-stat-label">Projects Completed</span>
+          </div>
+          <div class="about-stat-card reveal" style="transition-delay:0.2s">
+            <span class="about-stat-num counter" data-target="22">0</span>
+            <span class="about-stat-label">Services Offered</span>
+          </div>
+          <div class="about-stat-card reveal" style="transition-delay:0.3s">
+            <span class="about-stat-num counter" data-target="50">0</span>
+            <span class="about-stat-label">Expert Team Members</span>
+          </div>
+          <div class="about-stat-card reveal" style="transition-delay:0.4s">
+            <span class="about-stat-num counter" data-target="30">0</span>
+            <span class="about-stat-label">Districts Served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="reveal-left">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title" id="servicesTitle">
+        22 Specialized Services
+        <span class="underline-anim"></span>
+      </h2>
+      <p class="section-subtitle">Comprehensive architectural, engineering, and government approval services — all under one roof.</p>
+    </div>
+    <div class="services-double reveal" id="servicesDouble">
+      <div class="services-col" id="servicesCol1"></div>
+      <div class="services-col" id="servicesCol2"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="process-header reveal-left">
+      <div class="section-tag">How We Work</div>
+      <h2 class="section-title" id="processTitle">
+        Our 5-Step Process
+        <span class="underline-anim"></span>
+      </h2>
+      <p class="section-subtitle">From site visit to final delivery — a clear, transparent process that keeps you in control every step of the way.</p>
+    </div>
+    <div class="process-timeline reveal">
+      <div class="timeline-line">
+        <div class="timeline-line-fill" id="timelineFill"></div>
+      </div>
+      <div class="timeline-steps">
+        <div class="timeline-step reveal" style="transition-delay:0s">
+          <div class="step-circle"><span class="step-num">01</span><span class="step-ico">📍</span></div>
+          <div><div class="step-title">Site Visit</div><div class="step-desc">Our engineer visits your site, evaluates the plot, checks soil conditions, and prepares a detailed assessment report.</div></div>
+        </div>
+        <div class="timeline-step reveal" style="transition-delay:0.15s">
+          <div class="step-circle"><span class="step-num">02</span><span class="step-ico">📐</span></div>
+          <div><div class="step-title">Drawing Preparation</div><div class="step-desc">Architects prepare CAD drawings, 3D elevations, and structural plans per NBC regulations and local body requirements.</div></div>
+        </div>
+        <div class="timeline-step reveal" style="transition-delay:0.3s">
+          <div class="step-circle"><span class="step-num">03</span><span class="step-ico">📋</span></div>
+          <div><div class="step-title">Document Filing</div><div class="step-desc">We compile all required documents — EC, patta, chitta, parent deed — and file your application with the correct authority.</div></div>
+        </div>
+        <div class="timeline-step reveal" style="transition-delay:0.45s">
+          <div class="step-circle"><span class="step-num">04</span><span class="step-ico">🏛️</span></div>
+          <div><div class="step-title">Government Approval</div><div class="step-desc">We actively follow up with CMDA / DTCP / GCC / Panchayat offices, handle objections, and expedite your approval.</div></div>
+        </div>
+        <div class="timeline-step reveal" style="transition-delay:0.6s">
+          <div class="step-circle"><span class="step-num">05</span><span class="step-ico">✅</span></div>
+          <div><div class="step-title">Delivery</div><div class="step-desc">Approved plans and all official documents delivered digitally and as certified hard copies — project complete.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="reveal-left">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title" id="projectsTitle">
+        Featured Projects
+        <span class="underline-anim"></span>
+      </h2>
+      <p class="section-subtitle">A selection of projects we've successfully planned, designed, and got approved across Tamil Nadu.</p>
+    </div>
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="residential">Residential</button>
+      <button class="filter-tab" data-filter="commercial">Commercial</button>
+      <button class="filter-tab" data-filter="approval">Approval</button>
+      <button class="filter-tab" data-filter="interior">Interior</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="reveal-left" style="text-align:center;margin-bottom:0">
+      <div class="section-tag" style="justify-content:center">What Clients Say</div>
+      <h2 class="section-title" id="testimonialsTitle" style="display:block;text-align:center">
+        2,700+ Happy Homeowners
+        <span class="underline-anim" style="margin:6px auto 0"></span>
+      </h2>
+    </div>
+    <div class="testimonials-carousel reveal">
+      <div class="carousel-track-wrap">
+        <div class="carousel-track" id="carouselTrack"></div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn">←</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-btn" id="nextBtn">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div id="marquee">
+  <div class="marquee-label">Trusted By Builders &amp; Developers Across Tamil Nadu</div>
+  <div class="marquee-track-wrap">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="reveal-left">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title" id="faqTitle">
+        Frequently Asked Questions
+        <span class="underline-anim"></span>
+      </h2>
+      <p class="section-subtitle">Answers to the most common questions we get from clients about building approvals and our services.</p>
+    </div>
+    <div class="faq-list reveal" id="faqList"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-intro reveal-left">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title" id="contactTitle">
+        Start Your Project Today
+        <span class="underline-anim" style="margin:8px auto 0"></span>
+      </h2>
+      <p class="section-subtitle" style="text-align:center;margin:0.5rem auto 0">Free consultation available. Call, WhatsApp, or fill the form below — we respond within 2 hours.</p>
+    </div>
+<div class="contact-grid">
+  <div class="reveal contact-form-wrap">
+    <form id="contactForm">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name <span style="color:var(--gold)">*</span></label>
+          <input type="text" id="name" placeholder="Rajesh Kumar" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number <span style="color:var(--gold)">*</span></label>
+          <input type="tel" id="phone" placeholder="+91 82485 54031" autocomplete="tel" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="yourname@email.com" autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="service">Service Required <span style="color:var(--gold)">*</span></label>
+        <select id="service" required>
+          <option value="" disabled selected>Select a service...</option>
+          <option>2D Building Drawing</option>
+          <option>Vastu Drawing</option>
+          <option>3D Elevation</option>
+          <option>3D Interior Design</option>
+          <option>Building Approval</option>
+          <option>CMDA Approval</option>
+          <option>DTCP Approval</option>
+          <option>GCC Corporation Approval</option>
+          <option>Panchayat Union Approval</option>
+          <option>Land Approval</option>
+          <option>Demolition Approval</option>
+          <option>Subdivision Approval</option>
+          <option>Municipality Approval</option>
+          <option>Layout &amp; FMB Sketch</option>
+          <option>AutoCAD Drawing</option>
+          <option>Land Regularization</option>
+          <option>Soil Test</option>
+          <option>Structural Drawing &amp; Signed Report</option>
+          <option>Licensed Surveyor</option>
+          <option>Architectural Design</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="location">Plot / Project Location</label>
+        <input type="text" id="location" placeholder="e.g. Redhills, Chennai or Plot No. 12, Anna Nagar">
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Tell us about your project, plot size, floors planned, and any specific requirements..." rows="4"></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit" id="submitBtn">
+        <span id="submitText">Send Message →</span>
+      </button>
+
+    </form>
+  </div>
+      <div class="contact-info-side reveal" style="transition-delay:0.15s">
+
+  <div class="contact-info-item">
+    <div class="ci-icon"><i class="bi bi-geo-alt"></i></div>
+    <div>
+      <div class="ci-label">Address 1 — Redhills</div>
+      <div class="ci-value">No 40, Eswaran Nagar 4th Main Road,<br>
+      Avadi Main Road, Redhills, Chennai – 600052</div>
+    </div>
+  </div>
+
+  <div class="contact-info-item">
+    <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+    <div>
+      <div class="ci-label">Address 2 — Kolathur</div>
+      <div class="ci-value">No 82, Shakthivel Nagar,<br>
+      Balaji Nagar Main Road, Kolathur, Chennai – 600099</div>
+    </div>
+  </div>
+
+  <div class="contact-info-item">
+    <div class="ci-icon"><i class="bi bi-telephone"></i></div>
+    <div>
+      <div class="ci-label">Phone</div>
+      <div class="ci-value"><a href="tel:+918248554031">+91 82485 54031</a></div>
+    </div>
+  </div>
+
+  <div class="contact-info-item">
+    <div class="ci-icon"><i class="bi bi-whatsapp"></i></div>
+    <div>
+      <div class="ci-label">WhatsApp</div>
+      <div class="ci-value"><a href="https://wa.me/918248554031" target="_blank">+91 82485 54031 — Chat Now</a></div>
+    </div>
+  </div>
+
+  <div class="contact-info-item">
+    <div class="ci-icon"><i class="bi bi-clock"></i></div>
+    <div>
+      <div class="ci-label">Working Hours</div>
+      <div class="ci-value">Mon – Sun: 9:00 AM – 7:00 PM<br>24/7 WhatsApp Support</div>
+    </div>
+  </div>
+
+  <!-- dual maps — side by side -->
+<div class="map-dual">
+  <div>
+    <div class="map-label">📍 Redhills Office</div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3353.418538978864!2d80.15158699678956!3d13.193710999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a527d57d3ece005%3A0xd4a59e94749c0283!2sSmart%20Home%20Planners%20%26%20Engineers!5e1!3m2!1sen!2sin!4v1777535897776!5m2!1sen!2sin"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Redhills Office"></iframe>
+    </div>
+  </div>
+  <div>
+    <div class="map-label">📍 Kolathur Office</div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3353.418538978864!2d80.15158699678956!3d13.193710999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a527d57d3ece005%3A0xd4a59e94749c0283!2sSmart%20Home%20Planners%20%26%20Engineers!5e1!3m2!1sen!2sin!4v1777535897776!5m2!1sen!2sin"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Kolathur Office"></iframe>
+    </div>
+  </div>
+</div>
+
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-box">SHPE</div>
+          <div class="footer-logo-text">
+            <strong>Smart Home Planners &amp; Engineers</strong>
+            <span>Chennai, Tamil Nadu</span>
+          </div>
+        </div>
+        <p class="footer-about">Chennai's most trusted architectural and engineering firm since 2017. We turn your construction dreams into approved realities — with expertise, speed, and complete transparency across 30+ districts.</p>
+        <div class="footer-social">
+          <div class="social-ico" title="Facebook"><i class="bi bi-facebook"></i></div>
+          <div class="social-ico" title="Instagram"><i class="bi bi-instagram"></i></div>
+          <div class="social-ico" title="YouTube"><a href="https://www.youtube.com/@SmartHomePlanners_33/shorts" target="_blank"><i class="bi bi-youtube"></i></a></div>
+          <div class="social-ico" title="LinkedIn"><i class="bi bi-linkedin"></i></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Architectural Drawing</a></li>
+          <li><a href="#services">CMDA Approval</a></li>
+          <li><a href="#services">DTCP Approval</a></li>
+          <li><a href="#services">GCC Approval</a></li>
+          <li><a href="#services">Panchayat Approval</a></li>
+          <li><a href="#services">3D Elevation</a></li>
+          <li><a href="#services">Interior Design</a></li>
+          <li><a href="#services">Structural Drawing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+  <h4>Contact</h4>
+  <div class="footer-contact-item">
+    <span class="icon"><i class="bi bi-geo-alt"></i></span>
+    <p>Redhills: No 40, Eswaran Nagar 4th Main Road,<br>Chennai – 600052</p>
+  </div>
+  <div class="footer-contact-item">
+    <span class="icon"><i class="bi bi-geo-alt"></i></span>
+    <p>Kolathur: No 82, Shakthivel Nagar,<br>Chennai – 600099</p>
+  </div>
+  <div class="footer-contact-item">
+    <span class="icon"><i class="bi bi-telephone"></i></span>
+    <p><a href="tel:+918248554031">+91 82485 54031</a></p>
+  </div>
+  <div class="footer-contact-item">
+    <span class="icon"><i class="bi bi-envelope"></i></span>
+    <p><a href="mailto:info@shpe.in">info@shpe.in</a></p>
+  </div>
+</div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Smart Home Planners &amp; Engineers. All rights reserved. <a href="#">Privacy Policy</a></p>
+      <p>Developed by <a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank">SDGD</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns" id="floatBtns">
+  <a href="https://wa.me/919876543210" target="_blank" class="float-btn float-wa" title="WhatsApp Us"><i class="bi bi-whatsapp"></i></a>
+  <a href="tel:+919876543210" class="float-btn float-call" title="Call Now"><i class="bi bi-telephone"></i></a>
+</div>
+
+<!-- SCROLL TO TOP — theme-aware -->
+<button id="scroll-top" title="Back to top">↑</button>
+
+<script>
+/* ══════════════════════════════════════
+   0. DARK MODE PERSISTENCE (session only)
+══════════════════════════════════════ */
+// Apply saved theme immediately on every page load (before render)
+(function() {
+  if (sessionStorage.getItem('shpe-dark') === '1') {
+    document.body.classList.add('dark-mode');
+  }
+})();
+
+/* ── Dark mode toggle ── */
+const _darkToggle = document.getElementById('darkToggle');
+if (_darkToggle) {
+  // Sync button icon on page load
+  if (document.body.classList.contains('dark-mode')) {
+    _darkToggle.textContent = '☀️';
+  }
+
+  _darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.contains('dark-mode');
+    _darkToggle.textContent = isDark ? '☀️' : '🌙';
+    // Save to sessionStorage — clears on tab/browser close
+    if (isDark) {
+      sessionStorage.setItem('shpe-dark', '1');
+    } else {
+      sessionStorage.removeItem('shpe-dark');
+    }
+  });
+}
+
+/* ─── DATA ─── */
+const services = [
+  { num: '01', name: 'Architectural Drawing', desc: 'Precise CAD drawings per NBC/local norms' },
+  { num: '02', name: 'Building Plan Approval', desc: 'End-to-end plan approval assistance' },
+  { num: '03', name: 'CMDA Approval', desc: 'Chennai Metropolitan Development Authority' },
+  { num: '04', name: 'DTCP Approval', desc: 'Directorate of Town & Country Planning' },
+  { num: '05', name: 'GCC Approval', desc: 'Greater Chennai Corporation clearance' },
+  { num: '06', name: 'Panchayat Approval', desc: 'Rural panchayat building permits' },
+  { num: '07', name: '3D Elevation', desc: 'Photorealistic 3D exterior visualizations' },
+  { num: '08', name: 'Interior Design', desc: 'Modern & traditional interior concepts' },
+  { num: '09', name: 'Structural Drawing', desc: 'RCC structural design & detailing' },
+  { num: '10', name: 'Soil Test Report', desc: 'Geotechnical investigation & analysis' },
+  { num: '11', name: 'Site Survey', desc: 'Topographic & boundary surveying' },
+  { num: '12', name: 'Land Measurement', desc: 'Accurate plot measurement & patta check' },
+  { num: '13', name: 'EC & Document Check', desc: 'Encumbrance certificate verification' },
+  { num: '14', name: 'Completion Certificate', desc: 'Post-construction CC from authorities' },
+  { num: '15', name: 'Occupancy Certificate', desc: 'OC for residential & commercial buildings' },
+  { num: '16', name: 'Building Permit', desc: 'Construction permit filing & tracking' },
+  { num: '17', name: 'Layout Approval', desc: 'Plot subdivision & layout sanctioning' },
+  { num: '18', name: 'Regularisation', desc: 'Regularise unauthorised constructions' },
+  { num: '19', name: 'NOC Services', desc: 'Fire, Airport, Environment NOC assistance' },
+  { num: '20', name: 'Vastu Consultation', desc: 'Traditional Vastu Shastra guidance' },
+  { num: '21', name: 'Project Estimation', desc: 'Detailed BOQ & cost estimation' },
+  { num: '22', name: 'Construction Supervision', desc: 'On-site quality & progress monitoring' },
+];
+
+const projects = [
+  { img: 'assets/img/gallery/1-20.jpg', name: 'Luxury Villa — Adyar', cat: 'residential' },
+  { img: 'assets/img/gallery/CLoth%20shop%2003.jpg', name: 'Commercial Complex — T.Nagar', cat: 'commercial' },
+  { img: 'assets/img/gallery/pooja.jpeg', name: 'CMDA Approved — Velachery', cat: 'approval' },
+  { img: 'assets/img/gallery/1-17.jpg', name: 'Modern Home — OMR', cat: 'residential' },
+  { img: 'assets/img/gallery/view.jpeg', name: 'Interior — Nungambakkam', cat: 'interior' },
+  { img: 'assets/img/gallery/V1-21.jpg', name: 'Villa Project — ECR', cat: 'residential' },
+  { img: 'assets/img/gallery/K2-3.jpg', name: 'DTCP Layout — Tambaram', cat: 'approval' },
+  { img: 'assets/img/gallery/bed%202%20v1.jpg', name: 'Office Interior — Anna Nagar', cat: 'interior' },
+];
+
+const testimonials = [
+  { name: 'Rajesh Kumar', loc: 'Anna Nagar, Chennai', review: 'SHPE handled our CMDA approval in just 45 days — what we thought would take 6 months! Their team was responsive, transparent, and professional throughout. Highly recommended to anyone planning to build in Chennai.', initial: 'R' },
+  { name: 'Meenakshi Sundaram', loc: 'Tambaram, Chennai', review: 'We hired SHPE for our residential building plan and Panchayat approval. The architectural drawings were stunning and the approval process was smooth. The team kept us updated at every step. Truly a 5-star experience!', initial: 'M' },
+  { name: 'Suresh Babu', loc: 'Velachery, Chennai', review: 'Got our 3D elevation done and the result exceeded all our expectations. The design matched exactly what we envisioned. Great value for money, and the team is very knowledgeable about local building regulations.', initial: 'S' },
+  { name: 'Priya Rajan', loc: 'OMR, Chennai', review: 'Our GCC approval was stuck for months before we approached SHPE. Within weeks, they resolved all objections and got the approval through. I wish we had contacted them from day one!', initial: 'P' },
+  { name: 'Vikram Nair', loc: 'Adyar, Chennai', review: 'The construction supervision service by SHPE saved us from several potential issues on site. Their engineers are thorough, detail-oriented, and always available for queries. Our dream home is now a reality.', initial: 'V' },
+];
+
+const logos = ['GreenBuild Corp', 'Apex Developers', 'Metro Realty', 'SunTrust Homes', 'Infinity Projects', 'Nova Builders', 'Prime Constructions', 'Heritage Estates', 'BuildWell India', 'Crown Developers'];
+
+const faqs = [
+  { q: 'How long does CMDA approval take?', a: 'CMDA approval typically takes 45–90 days from the date of application submission. With SHPE, our relationships with the authority and complete document preparation ensure the fastest possible processing. We actively follow up and handle all objections on your behalf.' },
+  { q: 'What is the difference between CMDA, DTCP, GCC, and Panchayat approvals?', a: 'CMDA covers the Chennai Metropolitan Area (Chennai + suburbs). DTCP covers towns and municipalities across Tamil Nadu outside the CMDA zone. GCC is for properties within the Greater Chennai Corporation limits. Panchayat approval is for rural areas. We assess your plot location and tell you exactly which authority applies to you.' },
+  { q: 'Can you regularise an already constructed building without approval?', a: 'Yes. Tamil Nadu periodically issues regularisation schemes for unauthorised constructions. We handle the full regularisation process — assessment, drawing preparation, fee calculation, and filing. Contact us to assess your specific situation.' },
+  { q: 'Do I need to be present at government offices?', a: 'Not at all. We handle all office visits, document submissions, and follow-ups on your behalf. You only need to sign certain documents when required. We keep you updated via WhatsApp throughout the process.' },
+  { q: 'What documents are needed to start the approval process?', a: 'Typically: Sale deed / Parent deed, Patta & Chitta, FMB sketch, Encumbrance certificate (EC), Aadhar card, and any existing building drawings. We provide you with a complete checklist specific to your case after the initial consultation.' },
+  { q: 'What is your fee structure?', a: 'Our fees vary based on the type of approval, plot size, building area, and complexity of the project. We provide a complete transparent quotation before starting any work — no hidden charges. Contact us for a free consultation and quote.' },
+  { q: 'Do you handle projects outside Chennai?', a: 'Yes. We operate across 30+ districts in Tamil Nadu including Coimbatore, Madurai, Trichy, Salem, Vellore, Tirunelveli, and more. For outstation projects, site visits are arranged on a scheduled basis.' },
+];
+
+/* ─── PRELOADER ─── */
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('preloader').classList.add('fade-out');
+    startCounters();
+  }, 800);
+});
+
+/* ─── SCROLL ─── */
+window.addEventListener('scroll', () => {
+  const scrollTop = document.documentElement.scrollTop;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  document.getElementById('scroll-progress').style.width = ((scrollTop / docHeight) * 100) + '%';
+  document.getElementById('navbar').classList.toggle('scrolled', scrollTop > 80);
+
+  // Timeline fill
+  const processSection = document.getElementById('process');
+  if (processSection) {
+    const rect = processSection.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (window.innerHeight - rect.top) / (window.innerHeight + rect.height)));
+    const fill = document.getElementById('timelineFill');
+    if (fill) fill.style.width = (p * 100) + '%';
+  }
+}, { passive: true });
+
+document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+/* ─── HAMBURGER ─── */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => { hamburger.classList.remove('open'); mobileMenu.classList.remove('open'); });
+});
+
+/* ─── HERO SLIDER ─── */
+let currentSlide = 0;
+const slides = document.querySelectorAll('.hero-slide');
+const heroDots = document.querySelectorAll('.hero-dot');
+function goToSlide(n) {
+  slides[currentSlide].classList.remove('active');
+  heroDots[currentSlide].classList.remove('active');
+  currentSlide = (n + slides.length) % slides.length;
+  slides[currentSlide].classList.add('active');
+  heroDots[currentSlide].classList.add('active');
+}
+setInterval(() => goToSlide(currentSlide + 1), 5000);
+heroDots.forEach(dot => dot.addEventListener('click', () => goToSlide(parseInt(dot.dataset.slide))));
+
+/* ─── COUNTER ANIMATION ─── */
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const duration = 1800;
+  const start = performance.now();
+  function update(now) {
+    const elapsed = now - start;
+    const progress = Math.min(elapsed / duration, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    const val = Math.round(ease * target);
+    el.textContent = val.toLocaleString() + (target >= 100 ? '+' : '');
+    if (progress < 1) requestAnimationFrame(update);
+    else el.textContent = target.toLocaleString() + (target >= 100 ? '+' : '');
+  }
+  requestAnimationFrame(update);
+}
+function startCounters() {
+  document.querySelectorAll('.hero-stat .counter').forEach(el => animateCounter(el));
+}
+
+/* ─── INTERSECTION OBSERVER ─── */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      entry.target.querySelectorAll('.counter').forEach(c => {
+        if (!c.dataset.animated) { c.dataset.animated = '1'; animateCounter(c); }
+      });
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-scale, .about-stat-card, .about-img').forEach(el => observer.observe(el));
+document.querySelectorAll('.section-title').forEach(el => {
+  new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, { threshold: 0.3 }).observe(el);
+});
+
+/* ─── SERVICES ─── */
+const col1 = document.getElementById('servicesCol1');
+const col2 = document.getElementById('servicesCol2');
+services.forEach((svc, i) => {
+  const row = document.createElement('div');
+  row.className = 'service-row';
+  row.style.transitionDelay = `${(i % 11) * 0.05}s`;
+  row.innerHTML = `
+    <div class="svc-num">${svc.num}</div>
+    <div class="svc-main">
+      <div class="svc-name">${svc.name}</div>
+      <div class="svc-desc">${svc.desc}</div>
+    </div>
+    <div class="svc-arrow">→</div>
+  `;
+  row.addEventListener('click', () => { document.querySelector('#contact').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  if (i < 11) col1.appendChild(row);
+  else col2.appendChild(row);
+});
+const svcObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.querySelectorAll('.service-row').forEach((r, i) => {
+        setTimeout(() => r.classList.add('visible'), i * 50);
+      });
+      svcObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.05 });
+svcObserver.observe(document.getElementById('servicesDouble'));
+
+/* ─── PROJECTS ─── */
+const pGrid = document.getElementById('projectsGrid');
+function renderProjects(filter) {
+  const filtered = filter === 'all' ? projects : projects.filter(p => p.cat === filter);
+  pGrid.innerHTML = '';
+  filtered.forEach((p, i) => {
+    const card = document.createElement('div');
+    card.className = 'project-card';
+    card.style.transitionDelay = `${i * 0.08}s`;
+    card.innerHTML = `
+      <div class="project-img-wrap"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+      <div class="project-overlay">
+        <h3>${p.name}</h3>
+        <a href="#contact" class="btn btn-gold" style="font-size:0.85rem;padding:0.65rem 1.35rem">Get Your Plan</a>
+      </div>
+      <span class="project-tag-badge">${p.cat.charAt(0).toUpperCase() + p.cat.slice(1)}</span>
+    `;
+    pGrid.appendChild(card);
+  });
+  setTimeout(() => pGrid.querySelectorAll('.project-card').forEach(c => c.classList.add('visible')), 100);
+}
+renderProjects('all');
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    pGrid.querySelectorAll('.project-card').forEach(c => { c.style.opacity = '0'; c.style.transform = 'scale(0.95)'; });
+    setTimeout(() => renderProjects(tab.dataset.filter), 200);
+  });
+});
+
+/* ─── TESTIMONIALS ─── */
+const track = document.getElementById('carouselTrack');
+const dotsEl = document.getElementById('carouselDots');
+let cCurrent = 0;
+testimonials.forEach((t, i) => {
+  const card = document.createElement('div');
+  card.className = 'testimonial-card';
+  card.innerHTML = `
+    <div class="stars">★★★★★</div>
+    <p class="testimonial-text">"${t.review}"</p>
+    <div class="testimonial-author">
+      <div class="author-avatar">${t.initial}</div>
+      <div><div class="author-name">${t.name}</div><div class="author-loc">📍 ${t.loc}</div></div>
+    </div>
+  `;
+  track.appendChild(card);
+  const dot = document.createElement('div');
+  dot.className = 'c-dot' + (i === 0 ? ' active' : '');
+  dot.addEventListener('click', () => gotoCarousel(i));
+  dotsEl.appendChild(dot);
+});
+function gotoCarousel(n) {
+  cCurrent = (n + testimonials.length) % testimonials.length;
+  const cardWidth = track.children[0].offsetWidth + 24;
+  track.style.transform = `translateX(-${cCurrent * cardWidth}px)`;
+  document.querySelectorAll('.c-dot').forEach((d, i) => d.classList.toggle('active', i === cCurrent));
+}
+document.getElementById('prevBtn').addEventListener('click', () => gotoCarousel(cCurrent - 1));
+document.getElementById('nextBtn').addEventListener('click', () => gotoCarousel(cCurrent + 1));
+setInterval(() => gotoCarousel(cCurrent + 1), 5000);
+
+/* ─── MARQUEE ─── */
+const marqueeTrack = document.getElementById('marqueeTrack');
+[...logos, ...logos].forEach(l => {
+  const pill = document.createElement('div');
+  pill.className = 'logo-pill';
+  pill.textContent = l;
+  marqueeTrack.appendChild(pill);
+});
+
+/* ─── FAQ ─── */
+const faqList = document.getElementById('faqList');
+faqs.forEach((f, i) => {
+  const item = document.createElement('div');
+  item.className = 'faq-item';
+  item.innerHTML = `
+    <div class="faq-question">
+      <span>${f.q}</span>
+      <div class="faq-icon">+</div>
+    </div>
+    <div class="faq-answer">${f.a}</div>
+  `;
+  item.querySelector('.faq-question').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+  faqList.appendChild(item);
+});
+
+/* ─── CONTACT FORM ─── */
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  const txt = document.getElementById('submitText');
+  btn.disabled = true; txt.textContent = '⏳ Sending...';
+  setTimeout(() => {
+    btn.classList.add('success'); txt.textContent = '✅ Message Sent Successfully!';
+    this.reset();
+    setTimeout(() => { btn.classList.remove('success'); btn.disabled = false; txt.textContent = 'Send Message →'; }, 4000);
+  }, 1800);
+});
+
+/* ─── SMOOTH SCROLL ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); }
+  });
+});
+
+/* ─── ABOUT IMG REVEAL ─── */
+const aboutImg = document.querySelector('.about-img');
+if (aboutImg) {
+  new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.3 }).observe(aboutImg);
+}
+// ═══════════════════════════════════════════
+//   SCROLL TO TOP — show/hide logic
+// ═══════════════════════════════════════════
+const scrollTopBtn = document.getElementById('scroll-top');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    scrollTopBtn.style.opacity = '1';
+    scrollTopBtn.style.pointerEvents = 'auto';
+  } else {
+    scrollTopBtn.style.opacity = '0';
+    scrollTopBtn.style.pointerEvents = 'none';
+  }
+});
+
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ─── PRELOADER — cycling status + dismiss ─── */
+const plStatus = document.getElementById('plStatus');
+const plMessages = [
+  'Preparing your experience...',
+  'Loading approval services...',
+  'Checking your requirements...',
+  'Almost ready...'
+];
+let plIdx = 0;
+const plCycle = setInterval(() => {
+  plIdx = (plIdx + 1) % plMessages.length;
+  plStatus.style.opacity = '0';
+  setTimeout(() => {
+    plStatus.textContent = plMessages[plIdx];
+    plStatus.style.opacity = '1';
+  }, 500);
+}, 1500);                                        /* was 900ms — slower cycling */
+
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    clearInterval(plCycle);
+    document.getElementById('preloader').classList.add('fade-out');
+    startCounters();
+  }, 5500);                                      /* was 2800ms — matches new animation end */
+});
+
+</script>
+</body>
+</html>

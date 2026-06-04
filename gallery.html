@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Smart Home Planners & Engineers</title>
+<meta name="description" content="Browse our photo gallery of completed architectural projects, 3D elevations, interior designs, and approved building plans across Chennai and Tamil Nadu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-26G62L20WD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-26G62L20WD');
+</script>
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+
+<!-- NAVBAR — shared -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <img src="assets/img/logo.png" alt="Smart Home Planners logo" class="nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="nav-logo-monogram" style="display:none">SHPE</div>
+    <div class="nav-logo-text">
+      <strong>Smart Home</strong>
+      <span>Planners &amp; Engineers</span>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="workflow.html">Workflow</a>
+    <a href="gallery.html" class="active-link">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <button class="btn-dark-toggle" id="darkToggle" title="Toggle dark mode">🌙</button>
+    <a href="contact.html" class="btn-nav-cta">Free Consultation</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU — shared -->
+<div id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="workflow.html">Workflow</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<nav id="mobile-bottom-nav">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bn-item"><i class="bi bi-house-door"></i></a>
+    <a href="about.html" class="bn-item"><i class="bi bi-info-circle"></i></a>
+    <a href="services.html" class="bn-item"><i class="bi bi-gear"></i></a>
+    <a href="projects.html" class="bn-item"><i class="bi bi-briefcase"></i></a>
+    <a href="workflow.html" class="bn-item"><i class="bi bi-diagram-3"></i></a>
+    <a href="gallery.html" class="bn-item active"><i class="bi bi-image"></i></a>
+    <a href="contact.html" class="bn-item"><i class="bi bi-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- PAGE HERO — gl- scoped -->
+<section id="gl-hero">
+  <div class="gl-hero-bg"></div>
+  <div class="gl-hero-overlay"></div>
+  <div class="gl-hero-content">
+    <div class="gl-hero-tag">🖼️ Photo Gallery</div>
+    <h1 class="gl-hero-title">
+      Our Work,<br>
+      <span class="gl-gold-word">In Every Detail</span>
+    </h1>
+    <p class="gl-hero-sub">Browse through hundreds of completed projects — from luxury villas and commercial complexes to 3D interiors and government-approved building plans.</p>
+    <div class="gl-hero-pills">
+      <div class="gl-hero-pill">Residential</div>
+      <div class="gl-hero-pill">Commercial</div>
+      <div class="gl-hero-pill">3D Elevation</div>
+      <div class="gl-hero-pill">Interior Design</div>
+      <div class="gl-hero-pill">Approvals</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR — gl- scoped -->
+<div id="gl-stats-bar">
+  <div class="gl-stats-inner">
+    <div class="gl-sb-stat">
+      <span class="gl-sb-num gl-counter" data-target="2700">0</span>
+      <span class="gl-sb-label">Projects Completed</span>
+    </div>
+    <div class="gl-sb-stat">
+      <span class="gl-sb-num gl-counter" data-target="13500">0</span>
+      <span class="gl-sb-label">Designs Delivered</span>
+    </div>
+    <div class="gl-sb-stat">
+      <span class="gl-sb-num gl-counter" data-target="7">0</span>
+      <span class="gl-sb-label">Years Experience</span>
+    </div>
+    <div class="gl-sb-stat">
+      <span class="gl-sb-num gl-counter" data-target="98">0</span>
+      <span class="gl-sb-label">% Approval Rate</span>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED STRIP — gl- scoped -->
+<section id="gl-featured">
+  <div class="gl-featured-inner">
+    <div class="reveal-left">
+      <div class="section-tag">Featured Work</div>
+      <h2 class="section-title">Standout Projects</h2>
+    </div>
+    <div class="gl-fs-grid reveal" style="margin-top:2rem" id="glFeaturedGrid"></div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION — gl- scoped -->
+<section id="gl-section">
+  <div class="gl-section-inner">
+    <div class="reveal-left">
+      <div class="section-tag">Complete Portfolio</div>
+      <h2 class="section-title">All Projects</h2>
+      <p class="section-subtitle">Filter by category or browse everything — click any image to open the full-screen viewer.</p>
+    </div>
+
+    <div class="gl-filter-bar">
+      <div class="gl-filter-tabs">
+        <button class="gl-filter-tab active" data-filter="all">All</button>
+        <button class="gl-filter-tab" data-filter="residential">🏠 Residential</button>
+        <button class="gl-filter-tab" data-filter="commercial">🏢 Commercial</button>
+        <button class="gl-filter-tab" data-filter="3d-elevation">🏛️ 3D Elevation</button>
+        <button class="gl-filter-tab" data-filter="interior">🛋️ Interior</button>
+        <button class="gl-filter-tab" data-filter="approval">📋 Approvals</button>
+        <button class="gl-filter-tab" data-filter="layout">🗺️ Layout &amp; Land</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+        <div class="gl-count-badge">Showing <span id="glCountNum">0</span> photos</div>
+        <div class="gl-layout-toggle">
+          <button class="gl-lt-btn active" data-cols="4" title="4 columns"><i class="bi bi-grid-3x3-gap"></i></button>
+          <button class="gl-lt-btn" data-cols="3" title="3 columns"><i class="bi bi-grid"></i></button>
+          <button class="gl-lt-btn" data-cols="2" title="2 columns"><i class="bi bi-columns-gap"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="gl-grid"></div>
+  </div>
+</section>
+
+<!-- CTA — gl- scoped -->
+<section id="gl-cta">
+  <div class="gl-cta-inner reveal">
+    <span class="gl-cta-eyebrow">Ready to Start?</span>
+    <h2 class="gl-cta-title">Let's Build Your<br><span class="gl-gold-word">Dream Project</span></h2>
+    <p class="gl-cta-sub">Inspired by what you've seen? Get a free consultation and let our team turn your vision into an approved, beautifully designed reality.</p>
+    <div class="gl-cta-btns">
+      <a href="contact.html" class="btn btn-gold">🏛️ Get Free Consultation</a>
+      <a href="https://wa.me/918248554031" target="_blank" class="btn btn-outline">💬 WhatsApp Us Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER — shared -->
+<footer>
+  <div style="max-width:1320px;margin:0 auto">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-box">SHPE</div>
+          <div class="footer-logo-text">
+            <strong>Smart Home Planners &amp; Engineers</strong>
+            <span>Chennai, Tamil Nadu</span>
+          </div>
+        </div>
+        <p class="footer-about">Chennai's most trusted architectural and engineering firm since 2017. We turn your construction dreams into approved realities — with expertise, speed, and complete transparency across 30+ districts.</p>
+        <div class="footer-social">
+          <div class="social-ico"><i class="bi bi-facebook"></i></div>
+          <div class="social-ico"><i class="bi bi-instagram"></i></div>
+          <div class="social-ico"><i class="bi bi-youtube"></i></div>
+          <div class="social-ico"><i class="bi bi-linkedin"></i></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="workflow.html">Our Process</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Gallery Categories</h4>
+        <ul>
+          <li><a href="#" onclick="glFilterGallery('residential')">Residential Projects</a></li>
+          <li><a href="#" onclick="glFilterGallery('commercial')">Commercial Buildings</a></li>
+          <li><a href="#" onclick="glFilterGallery('3d-elevation')">3D Elevations</a></li>
+          <li><a href="#" onclick="glFilterGallery('interior')">Interior Designs</a></li>
+          <li><a href="#" onclick="glFilterGallery('approval')">Approved Plans</a></li>
+          <li><a href="#" onclick="glFilterGallery('layout')">Layouts &amp; Land</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <span class="icon"><i class="bi bi-geo-alt"></i></span>
+          <p>Redhills: No 40, Eswaran Nagar 4th Main Road, Chennai – 600052</p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon"><i class="bi bi-geo-alt"></i></span>
+          <p>Kolathur: No 82, Shakthivel Nagar, Chennai – 600099</p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon"><i class="bi bi-telephone"></i></span>
+          <p><a href="tel:+918248554031">+91 82485 54031</a></p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon"><i class="bi bi-envelope"></i></span>
+          <p><a href="mailto:info@shpe.in">info@shpe.in</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Smart Home Planners &amp; Engineers. All rights reserved. <a href="#">Privacy Policy</a></p>
+      <p>Developed by <a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank">SDGD</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOAT BUTTONS — shared -->
+<div class="float-btns">
+  <a href="https://wa.me/918248554031" target="_blank" class="float-btn float-wa" title="WhatsApp Us"><i class="bi bi-whatsapp"></i></a>
+  <a href="tel:+918248554031" class="float-btn float-call" title="Call Now"><i class="bi bi-telephone"></i></a>
+</div>
+<button id="scroll-top" title="Back to top">↑</button>
+
+<!-- LIGHTBOX — gl- scoped -->
+<div id="gl-lightbox">
+  <div class="gl-lb-inner">
+    <button class="gl-lb-btn" id="glLbPrev">←</button>
+    <div class="gl-lb-img-wrap">
+      <button class="gl-lb-close" id="glLbClose">✕</button>
+      <div class="gl-lb-counter" id="glLbCounter">1 / 24</div>
+      <img id="gl-lb-img" src="" alt="">
+      <div class="gl-lb-info">
+        <div class="gl-lb-cat" id="glLbCat"></div>
+        <div class="gl-lb-title" id="glLbTitle"></div>
+        <div class="gl-lb-loc" id="glLbLoc"></div>
+      </div>
+    </div>
+    <button class="gl-lb-btn" id="glLbNext">→</button>
+  </div>
+  <div class="gl-lb-thumbs" id="glLbThumbs"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
